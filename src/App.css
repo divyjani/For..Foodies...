@@ -1,0 +1,39 @@
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.8s ease-out 0.3s forwards;
+}
+.custom-swiper .swiper-button-next,
+.custom-swiper .swiper-button-prev {
+  margin-inline: 1rem; /* Adds horizontal space */
+  margin-block: 1rem;  /* Adds vertical space */
+}
+
+.custom-swiper .swiper-pagination,
+.custom-swiper .swiper-scrollbar {
+  margin-top: 2rem; /* Already good, but you can increase if needed */
+}
